@@ -1,0 +1,42 @@
+[
+  {
+    "id": 7021,
+    "image": "/src/assets/p1.png",
+    "name": "Prince",
+    "course": "B.Sc Information Technology",
+    "role": "Frontend Developer",
+    "batch": "2026-27"
+  },
+  {
+    "id": 7323,
+    "image": "/src/assets/p2.png",
+    "name": "Akash",
+    "course": "B.Sc Information Technology",
+    "role": "Frontend Developer",
+    "batch": "2026-27"
+  },
+  {
+    "id": 7042,
+    "image": "/src/assets/p3.png",
+    "name": "John",
+    "course": "B.Sc Computer Application",
+    "role": "cloud",
+    "batch": "2026-27"
+  },
+  {
+    "id": 2078,
+    "image": "/src/assets/p4.png",
+    "name": "Raji",
+    "course": "B.Sc Information Technology",
+    "role": "Frontend Developer",
+    "batch": "2026-27"
+  },
+  {
+    "id": 2099,
+    "image": "/src/assets/p5.png",
+    "name": "Sri Maha",
+    "course": "B.Sc Information Technology",
+    "role": "Frontend Developer",
+    "batch": "2025-26"
+  }
+]

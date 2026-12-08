@@ -1,0 +1,160 @@
+body{
+  background-color: chocolate;
+  margin: 0px;
+}
+.b1{
+    display: flex;
+    flex-direction: column;
+}
+.b11{
+    background-color: rgb(30, 30, 30);
+    margin: 0px;
+    display: flex;
+    max-height: 10%;
+}
+
+.tbox{
+    flex-grow: 1;
+}
+.logo img{
+    width: 75px;
+    height: 75px;
+    display: block;
+}
+
+.title{
+    text-align: left;
+    margin-top: 20px;
+    color: chocolate; 
+}
+.sm img{
+    margin-top: 12px;
+    width: 50px;
+    height: 50px;
+    display: block;
+}
+.b12{
+    display: flex;
+
+}
+.b21{
+    background-color:rgb(44, 44, 44) ;
+    flex-basis: 175px;
+    padding-left: 15px;
+    padding-right: 10px;
+}
+.b22{
+    background:rgb(255, 255, 255);
+    flex-grow: 1;
+    min-height: 87vh;
+}
+.b3{
+    padding: 15px;
+    gap: 50px;
+
+}
+h2{
+    color:chocolate;
+}
+h3{
+    color: black;
+    padding: 0px;
+    margin: 0px;
+}
+.p{
+    padding: 0%;
+    margin: 0px;
+}
+.dark{
+    background-color:rgb(42, 42, 42 , 0.0);
+    border: 0px;
+}
+.batch{
+    background-color:chocolate;
+    border: 0px;
+    border-radius: 20px 20px 20px 20px;
+    padding: 15px 50px;
+    text-align: center;
+}
+.branch{
+    background-color:chocolate;
+    border: 0px;
+    border-radius: 20px 20px 20px 20px;
+    margin-bottom:100%;
+    padding: 14px ;
+    text-align: center;   
+}
+
+.student-card{
+    background-color:chocolate;
+    border-radius: 20px 20px 20px 20px;
+    margin: 30px;
+    padding: 0px;
+    display: flex;
+}
+.student-card img{
+    width: 150x;
+    height: 152px;
+    display: block;
+    margin-right: 25px;
+    padding: 0px;
+    border-radius: 20px 00px 00px 20px;
+    object-fit: cover;
+}
+.search-box{
+        background:transparent;
+        border: 0px;
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        padding-right: 15px;
+        border-radius: 20px 20px 20px 20px;
+}
+.search img{
+    width: 50px;
+    height: 50px;
+    display: block;
+}
+.search{
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+.details{
+    padding-top: 10px;
+}
+
+
+
+.dark-mode {
+    background-color: black;
+}
+.dark-mode .b11 {
+    background-color: chocolate;
+    color: black;
+    border-color: rgb(24, 24, 24);;
+}
+.dark-mode .b21 {
+    background-color: rgb(42, 42, 42);
+}
+.dark-mode .b22 {
+    background-color: gray;
+}
+.dark-mode .student-card {
+    background-color: rgb(42, 42, 42);
+}
+.dark-mode h2{
+    color: white;
+}
+.dark-mode h3{
+    color: white;
+}
+.dark-mode p {
+    color: white;
+}
+.dark-mode .title {
+    color: black;
+}
+.dark-mode body{
+    color: white;
+}
